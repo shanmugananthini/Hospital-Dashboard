@@ -1,0 +1,6 @@
+patient_id,name,age,gender,insurance_type
+1,Ravi Kumar,45,Male,Private
+2,Sita Rani,30,Female,Government
+3,Arjun Das,60,Male,Private
+4,Meena Iyer,25,Female,Private
+5,Kumar Raj,55,Male,Government

@@ -1,0 +1,6 @@
+outcome_id,patient_id,outcome_type
+1,1,Recovered
+2,2,Improved
+3,3,Transferred
+4,4,Recovered
+5,5,Deceased

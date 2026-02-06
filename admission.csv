@@ -1,0 +1,6 @@
+admission_id,patient_id,department_id,doctor_id,admission_type,admission_date,discharge_date
+1,1,1,1,Scheduled,2026-01-05,2026-01-10
+2,2,2,2,Emergency,2026-01-15,2026-01-18
+3,3,3,3,Scheduled,2026-02-01,2026-02-06
+4,4,4,4,Emergency,2026-02-10,2026-02-12
+5,5,5,5,Scheduled,2026-03-01,2026-03-05
